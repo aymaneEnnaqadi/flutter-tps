@@ -1,0 +1,10 @@
+.DS_Store
+*.pdf
+google-services.json
+GoogleService-Info.plist
+build/
+.dart_tool/
+.idea/
+*.iml
+local.properties
+*-debug.log
